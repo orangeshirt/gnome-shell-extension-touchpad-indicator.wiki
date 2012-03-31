@@ -24,3 +24,24 @@ Pull the code from repository and move it to
 ~/.local/share/gnome-shell/extensions/touchpad-indicator@orangeshirt
 
 Finally restart the shell with Alt+F2 and 'r' or logout and in.
+
+## How can I translate the extension?
+You have to open a terminal and change your directory:
+
+`cd ~/.local/share/gnome-shell/extensions/touchpad-indicator@orangeshirt/`
+
+Now you have to start a new translation file with:
+
+`msginit`
+
+After that you'll find a new file like de.po (where de is the language abbreviation of your language) in the directory above. Open this file with your prefered texteditor and change the strings to your language.
+That's it. Please push this file in github or send it to my email address (You could find them in the code of extension.js)
+If you would test your language file before you send it to me you have to do the following things:
+
+`mkdir -p locale/de/LC_MESSAGES`
+
+`msgfmt de.po -o locale/de/LC_MESSAGES/touchpad-indicator@orangeshirt.mo`
+
+where 'de' is the language abbreviation of your translation. It is the same as for the .po file.
+
+Now you could restart gnome-shell with Alt+F2 and 'r' or logout and in. Touchpad-indicator now should be shown in your language.
