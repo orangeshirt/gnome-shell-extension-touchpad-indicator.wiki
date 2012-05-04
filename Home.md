@@ -44,3 +44,7 @@ If you would test your language file before you send it to me you have to do the
 where 'de' is the language abbreviation of your translation. It is the same as for the .po file.
 
 Now you could restart gnome-shell with Alt+F2 and 'r' or logout and in. Touchpad-indicator now should be shown in your language.
+
+## FAQ
+### Auto Switch function always disable the touchpad
+Please test in a terminal if 'xinput' is installed on your pc. The auto switch function need xinput to detect a plugged mouse. On Fedora xinput is not installed by default. You have to install the package 'xorg-x11-apps'. If xinput is installed and you have this error, please report an error.
