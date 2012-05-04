@@ -47,4 +47,4 @@ Now you could restart gnome-shell with Alt+F2 and 'r' or logout and in. Touchpad
 
 ## FAQ
 ### Auto Switch function always disable the touchpad
-Please test in a terminal if 'xinput' is installed on your pc. The auto switch function need xinput to detect a plugged mouse. On Fedora xinput is not installed by default. You have to install the package 'xorg-x11-apps'. If xinput is installed and you have this error, please report an error.
+Please test in a terminal if 'xinput' is installed on your pc. The auto switch function need xinput to detect a plugged mouse. On Fedora xinput is not installed by default. You have to install the package 'xorg-x11-apps'. If xinput is installed and you have this error, please report it.
