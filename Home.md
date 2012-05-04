@@ -6,8 +6,7 @@ Touchpad Indicator is a minimalistic Touchpad management extension for the Gnome
 ## What does it?
 Touchpad Indicator allows you to switch your Touchpad On or Off, if a Trackpoint exists it is also possible to switch it On or Off through the extension (Needs 'xinput' to detect and switch the trackpoint).
 
-There's further the possibility to automatically switch On or Off the touchpad and/or trackpoint if a mouse is detected at startup or if a mouse is plugged or 
-The automatc switch off is disabled by default.
+There's further the possibility to automatically switch On or Off the touchpad and/or trackpoint if a mouse is detected at startup or if a mouse is plugged or the automatc switch off is disabled by default. (Needs 'xinput' to detect a mouse)
 
 If your touchpad use synclient the extension also use synclient to switch the touchpad On or Off and not the standard gsettings values of gnome-shell.
 
