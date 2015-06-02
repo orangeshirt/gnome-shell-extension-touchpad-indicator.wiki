@@ -14,7 +14,7 @@ If your touchpad use synclient the extension also use synclient to switch the to
 To choose your preferred option you could change the values below "Indicatorsettings".
 
 ## How can I install the extension
-The easiest way is to install the extension from https://extensions.gnome.org
+The easiest way is to install the extension from https://extensions.gnome.org.
 You can use this link: https://extensions.gnome.org/extension/131/touchpad-indicator/
 
 But the newest version you'll find on github:
